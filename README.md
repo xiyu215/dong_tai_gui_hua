@@ -1,5 +1,7 @@
 # dong_tai_gui_hua
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 强化学习**动态规划（Dynamic Programming）**迭代策略评估的最小示例，通过贝尔曼期望方程就地（in-place）迭代求解两状态马尔可夫决策过程的状态价值函数。
 
 ## 内容说明
